@@ -58,7 +58,7 @@ export const arFailures: FailureMessages = {
       + 'القادم.',
     plan_level_not_included: 'لا يشمل اشتراكك في TensorPass هذا المستوى من الذكاء. انتقل إلى اشتراك أكبر '
       + 'لاستخدامه.',
-    account_signed_out: 'سجّل {account} خروجك. «اربط الذكاء الاصطناعي الخاص بك» مرة أخرى لتسجيل الدخول.',
+    account_signed_out: 'سجّل {account} خروجك. انقر على «اربط الذكاء الاصطناعي الخاص بك» مرة أخرى لتسجيل الدخول.',
     account_no_credit: 'لم يبقَ رصيد في حساب {account} الخاص بك. أضف رصيدًا عبر '
       + 'https://openrouter.ai/settings/credits، أو سجّل الخروج لتربط حسابًا آخر.',
     account_limit: '{account} بلغ حد الاستخدام في الوقت الحالي. حاول مرة أخرى لاحقًا.',
