@@ -35,7 +35,7 @@ export const arFailures: FailureMessages = {
     no_account: 'لا يوجد في {wallet} أي حساب ذكاء اصطناعي بعد. أضف حسابًا في {wallet}، ثم حاول مرة أخرى.',
     account_removed: 'أُزيل الحساب الذي كان يجيب من {wallet}. اسأل مرة أخرى لتحصل على إجابة من حساب آخر.',
     site_not_connected: 'هذا الموقع غير مرتبط بالذكاء الاصطناعي الخاص بك بعد. اربطه، ثم حاول مرة أخرى.',
-    approval_needed: 'ينتظر {wallet} موافقتك على هذا الموقع. انقر على اربط الذكاء الاصطناعي الخاص بك للموافقة عليه.',
+    approval_needed: 'ينتظر {wallet} موافقتك على هذا الموقع. انقر على «اربط الذكاء الاصطناعي الخاص بك» للموافقة عليه.',
     site_declined: 'رفضت هذا الموقع في {wallet}. اربطه مرة أخرى للموافقة عليه.',
     wallet_window_closed: 'أُغلقت نافذة {wallet} قبل النهاية. اربط الموقع مرة أخرى للإنهاء.',
     wallet_stopped: 'توقف {wallet} قبل النهاية. حاول مرة أخرى.',
@@ -48,8 +48,8 @@ export const arFailures: FailureMessages = {
       + 'نموذجًا يقرأ الصور، ثم حاول مرة أخرى.',
   },
   local: {
-    approval_needed: 'ينتظر TensorPass موافقتك على هذا الموقع. اضغط على إشعار TensorPass للموافقة عليه.',
-    wallet_window_closed: 'أُغلق TensorPass قبل النهاية. اضغط على استخدام TensorPass مرة أخرى للإنهاء.',
+    approval_needed: 'ينتظر TensorPass موافقتك على هذا الموقع. اضغط على «إشعار TensorPass» للموافقة عليه.',
+    wallet_window_closed: 'أُغلق TensorPass قبل النهاية. اضغط على «استخدام TensorPass» مرة أخرى للإنهاء.',
     wallet_stopped: 'توقف TensorPass عن الاستجابة على هذا الهاتف. افتح TensorPass، ثم حاول مرة أخرى.',
   },
   web: {
@@ -58,7 +58,7 @@ export const arFailures: FailureMessages = {
       + 'القادم.',
     plan_level_not_included: 'لا يشمل اشتراكك في TensorPass هذا المستوى من الذكاء. انتقل إلى اشتراك أكبر '
       + 'لاستخدامه.',
-    account_signed_out: 'سجّل {account} خروجك. اربط الذكاء الاصطناعي الخاص بك مرة أخرى لتسجيل الدخول.',
+    account_signed_out: 'سجّل {account} خروجك. «اربط الذكاء الاصطناعي الخاص بك» مرة أخرى لتسجيل الدخول.',
     account_no_credit: 'لم يبقَ رصيد في حساب {account} الخاص بك. أضف رصيدًا عبر '
       + 'https://openrouter.ai/settings/credits، أو سجّل الخروج لتربط حسابًا آخر.',
     account_limit: '{account} بلغ حد الاستخدام في الوقت الحالي. حاول مرة أخرى لاحقًا.',
